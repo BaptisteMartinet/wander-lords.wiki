@@ -1,6 +1,6 @@
 # The stack
 * React native (expo)
-* GraphQl (apollo server/client)
+* GraphQL (apollo server/client)
 
 
 # Libraries
