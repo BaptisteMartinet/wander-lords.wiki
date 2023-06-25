@@ -5,10 +5,12 @@
 
 # Libraries
 ## Front
+* https://reactnative.dev/
 * https://docs.expo.dev/
 * https://docs.expo.dev/versions/latest/sdk/localization/
 * https://tamagui.dev/
-* https://www.npmjs.com/package/react-native-maps
+* https://www.npmjs.com/package/react-native-maps/
 
 ## Back
-* https://www.apollographql.com
+* https://graphql.org/
+* https://www.apollographql.com/
