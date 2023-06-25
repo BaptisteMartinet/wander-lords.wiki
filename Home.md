@@ -1,3 +1,3 @@
 Welcome to the wander-lords wiki!
 
-[test](https://github.com/BaptisteMartinet/wander-lords/wiki/Resources)
+Use the `Pages` menu on the right to navigate.
