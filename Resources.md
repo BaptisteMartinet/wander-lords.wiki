@@ -8,6 +8,7 @@
 * https://reactnative.dev/
 * https://docs.expo.dev/
 * https://docs.expo.dev/versions/latest/sdk/localization/
+* https://reactnavigation.org/
 * https://tamagui.dev/
 * https://www.npmjs.com/package/react-native-maps/
 
