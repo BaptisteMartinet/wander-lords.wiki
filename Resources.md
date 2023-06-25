@@ -1,6 +1,7 @@
 # The stack
 * React native (expo)
 * GraphQL (apollo server/client)
+* MariaDB
 
 
 # Libraries
