@@ -1,5 +1,3 @@
-Real estate simulation mais fun.
-
 On divise la planète avec un cadriage de cellules de 50 metres de cotés.
 
 Les utilisateurs ont le droit à 1 claim par jour pour récupérer un carré.
