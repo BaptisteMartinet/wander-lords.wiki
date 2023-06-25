@@ -1,1 +1,0 @@
-[Wander Lords](https://github.com/BaptisteMartinet/wander-lords/wiki)
